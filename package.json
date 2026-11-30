@@ -1,0 +1,19 @@
+{
+  "name": "book-scout-marketplace",
+  "version": "1.0.0",
+  "description": "The Book Scout Marketplace — a used-book marketplace with Stripe Connect 10% platform fees",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "multer": "^2.5.0",
+    "stripe": "^16.11.0"
+  }
+}
