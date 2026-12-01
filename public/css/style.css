@@ -30,6 +30,7 @@ a { color: var(--green); }
 .brand { display: flex; align-items: center; gap: .6rem; color: #f5efdf; text-decoration: none; font-size: 1.45rem; font-weight: bold; letter-spacing: .02em; }
 .brand em { color: var(--gold); font-style: normal; font-weight: normal; }
 .book-mark { width: 30px; height: 30px; color: var(--gold); flex: none; }
+.brand-logo { height: 52px; width: 52px; object-fit: contain; border-radius: 8px; flex: none; }
 .gold-rule { height: 4px; background: var(--gold); }
 .main-nav { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; }
 .main-nav a { color: #f5efdf; text-decoration: none; font-size: .98rem; }
